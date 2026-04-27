@@ -1,0 +1,22 @@
+# Backend
+backend/.env
+backend/.env.backup
+backend/.env.production
+backend/vendor/
+backend/node_modules/
+backend/public/storage
+backend/storage/*.key
+backend/.phpunit.cache
+backend/.phpunit.result.cache
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/*.local
+
+# System
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
